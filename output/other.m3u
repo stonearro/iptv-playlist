@@ -1,7 +1,9 @@
 #EXTM3U x-tvg-url="https://live.fanmingming.cn/e.xml"
 # 由 GitHub Actions 自动生成, 请勿手动编辑
-# 更新时间: 2026-12-08 06:43 UTC
+# 更新时间: 2026-12-09 04:37 UTC
 
+#EXTINF:-1 tvg-id="BreadTV面包台" tvg-name="Bread TV面包台" group-title="其他",Bread TV面包台
+https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
 #EXTINF:-1 tvg-id="VOA美国之音" tvg-name="VOA美国之音" group-title="其他",VOA美国之音
 https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
 #EXTINF:-1 tvg-id="上虞1新闻综合" tvg-name="上虞1新闻综合" group-title="其他",上虞1新闻综合
@@ -11,7 +13,7 @@ https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
 #EXTINF:-1 tvg-id="上虞经济文化" tvg-name="上虞经济文化" group-title="其他",上虞经济文化
 https://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
 #EXTINF:-1 tvg-id="兵器科技" tvg-name="兵器科技" group-title="其他" tvg-logo="https://www.xn--rgv465a.top/tvlogo/兵器科技.png",兵器科技
-https://live.264788.xyz/channel/bingqikeji?streamid=530cb4e58bbc48b7fc26f5e0a2e47966&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+https://live.264788.xyz/channel/bingqikeji?streamid=6fc55a0966bdad1e1cdf39a4d37dd776&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 #EXTINF:-1 tvg-id="农安新闻综合" tvg-name="农安新闻综合" group-title="其他",农安新闻综合
 https://stream2.jlntv.cn/naxw/sd/live.m3u8
 #EXTINF:-1 tvg-id="前郭综合" tvg-name="前郭综合" group-title="其他",前郭综合
@@ -38,15 +40,10 @@ http://222.179.155.21:1935/ch0.m3u8
 https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 #EXTINF:-1 tvg-id="白山新闻综合" tvg-name="白山新闻综合" group-title="其他",白山新闻综合
 https://stream2.jlntv.cn/baishan1/sd/live.m3u8
-#EXTINF:-1 tvg-name="荣昌综合 (404p)" group-title="其他",荣昌综合 (404p)
-#EXTVLCOPT:http-referrer=http://183.64.181.25:40023/
-http://183.64.181.25:40023/rongchang01.m3u8
 #EXTINF:-1 tvg-id="辽源新闻综合" tvg-name="辽源新闻综合" group-title="其他",辽源新闻综合
 https://stream2.jlntv.cn/liaoyuan1/sd/live.m3u8
 #EXTINF:-1 tvg-id="通化新闻" tvg-name="通化新闻" group-title="其他",通化新闻
 https://stream2.jlntv.cn/tonghua1/sd/live.m3u8
-#EXTINF:-1 tvg-id="重温经典" tvg-name="重温经典" group-title="其他" tvg-logo="https://live.fanmingming.cn/tv/重温经典.png",重温经典
-http://8.138.7.223/tv/cwjd.php
 #EXTINF:-1 tvg-id="长春综合" tvg-name="长春综合" group-title="其他",长春综合
 https://stream2.jlntv.cn/jlcc/sd/live.m3u8
 #EXTINF:-1 tvg-id="集安综合" tvg-name="集安综合" group-title="其他",集安综合
